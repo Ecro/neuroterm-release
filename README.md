@@ -4,19 +4,21 @@
 
 **The serial and SSH terminal your coding agent can use.**
 
-NeuroTerm is a free serial and SSH terminal for embedded developers on Windows and Linux. It opens serial (UART), SSH with an SFTP sidebar, WSL, local shell and TCP / RTT tabs, up to 20 sessions at once. Through **Terminal Use**, its built-in MCP server, Claude Code and Codex can read your serial and SSH consoles and type only when you allow.
+NeuroTerm is a free serial and SSH terminal for embedded developers on Windows and Linux, built as a serial terminal for AI agents. It opens serial (UART), SSH with an SFTP sidebar, WSL, local shell and TCP / RTT tabs, up to 20 sessions at once. Through **Terminal Use**, its built-in MCP server, Claude Code and Codex can read your serial and SSH consoles and type only when you allow.
 
-[Website](https://neuroterm.dev) · [Download](https://neuroterm.dev/download) · [Docs](https://neuroterm.dev/docs) · [Demo video](https://www.youtube.com/watch?v=9ddM6887Hpw) · [Report an issue](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
+[Website](https://neuroterm.dev) · [Download](https://neuroterm.dev/download) · [Docs](https://neuroterm.dev/docs) · [Demo video](https://www.youtube.com/watch?v=9ddM6887Hpw) · [Terminal Use demo (56 s)](https://www.youtube.com/watch?v=F3qR56K3Uqc) · [Report an issue](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
 
 ![NeuroTerm: Claude Code beside a serial tab](https://neuroterm.dev/media/neuroterm-preview.png)
 
 ## Why
 
-A coding agent that opens `/dev/ttyUSB0` itself tends to hang: a serial port never closes, so a tool call that reads it never returns (see [anthropics/claude-code#6237](https://github.com/anthropics/claude-code/issues/6237)). In NeuroTerm the port stays open in a tab you can watch. The agent reads the boot log there, and before it runs a command, types or resets the board, the tab asks you. More: [Claude Code and Codex on your serial port](https://neuroterm.dev/claude-code-serial-port).
+A coding agent that opens `/dev/ttyUSB0` itself tends to hang: a serial port never closes, so a tool call that reads it never returns (see [anthropics/claude-code#6237](https://github.com/anthropics/claude-code/issues/6237)). In NeuroTerm the port stays open in a tab you can watch. The agent reads the boot log there, and before it runs a command, types or resets the board, the tab asks you. More: [Claude Code and Codex on your serial port](https://neuroterm.dev/claude-code-serial-port), and [a serial terminal for AI agents: three setups compared](https://neuroterm.dev/serial-terminal-for-ai-agents).
 
 ## Terminal Use (MCP server)
 
 NeuroTerm registers its MCP server, named `neuroterm`, with Claude Code and Codex for you.
+
+[![Terminal Use demo, 56 s: Claude Code reads the serial console, borrows the port to flash and checks the gateway over SSH](https://i.ytimg.com/vi/F3qR56K3Uqc/maxresdefault.jpg)](https://www.youtube.com/watch?v=F3qR56K3Uqc)
 
 1. Open **Settings → Coding agents → Connect a coding agent**, choose **Connect…** in the row of the host where your agent runs and keep Terminal Use on.
 2. Start `claude` or `codex` in a NeuroTerm **Local** or **WSL** tab. On Windows, start Codex from a WSL tab.
