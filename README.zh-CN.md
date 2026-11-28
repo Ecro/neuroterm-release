@@ -6,7 +6,7 @@
 
 NeuroTerm 是一款面向嵌入式开发者的免费串口和 SSH 终端，支持 Windows 和 Linux。它可以打开串口（UART）、带 SFTP 侧栏的 SSH、WSL、本地 Shell 以及 TCP / RTT 标签页，最多同时 20 个会话。通过内置的 MCP 服务器 **Terminal Use**，Claude Code 和 Codex 可以读取你的串口和 SSH 控制台，并且只在你允许时才输入。
 
-[官网](https://neuroterm.dev) · [下载](https://neuroterm.dev/download) · [文档](https://neuroterm.dev/docs) · [演示视频](https://www.youtube.com/watch?v=9ddM6887Hpw) · [反馈问题](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
+[官网](https://neuroterm.dev) · [下载](https://neuroterm.dev/download) · [文档](https://neuroterm.dev/docs) · [演示视频](https://www.youtube.com/watch?v=9ddM6887Hpw) · [Terminal Use 演示（56 秒）](https://www.youtube.com/watch?v=F3qR56K3Uqc) · [反馈问题](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
 
 ![NeuroTerm：Claude Code 与串口标签页并排](https://neuroterm.dev/media/neuroterm-preview.png)
 

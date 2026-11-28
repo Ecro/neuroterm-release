@@ -6,7 +6,7 @@
 
 NeuroTerm は組み込み開発者向けの無料のシリアル / SSH ターミナルで、Windows と Linux に対応しています。シリアル（UART）、SFTP サイドバー付きの SSH、WSL、ローカルシェル、TCP / RTT のタブを開けて、最大 20 セッションを同時に扱えます。内蔵の MCP サーバー **Terminal Use** を通じて、Claude Code と Codex があなたのシリアル / SSH コンソールを読み、あなたが許可したときだけ入力します。
 
-[Web サイト](https://neuroterm.dev) · [ダウンロード](https://neuroterm.dev/download) · [ドキュメント](https://neuroterm.dev/docs) · [デモ動画](https://www.youtube.com/watch?v=9ddM6887Hpw) · [不具合の報告](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
+[Web サイト](https://neuroterm.dev) · [ダウンロード](https://neuroterm.dev/download) · [ドキュメント](https://neuroterm.dev/docs) · [デモ動画](https://www.youtube.com/watch?v=9ddM6887Hpw) · [Terminal Use のデモ（56 秒）](https://www.youtube.com/watch?v=F3qR56K3Uqc) · [不具合の報告](https://github.com/Ecro/neuroterm-issues/issues/new/choose)
 
 ![NeuroTerm：Claude Code とシリアルタブを並べた画面](https://neuroterm.dev/media/neuroterm-preview.png)
 
