@@ -50,6 +50,8 @@ NeuroTerm は `neuroterm` という名前の MCP サーバーを Claude Code と
 
 Windows 10/11（`.exe`、`.msi`）と Linux（`.deb`、`.rpm`、`.AppImage`）：[最新リリース](https://github.com/Ecro/neuroterm-release/releases/latest) または [neuroterm.dev/download](https://neuroterm.dev/download) から。macOS にはまだ対応していません。
 
+コーディングエージェントに任せることもできます。Claude Code か Codex に `Read https://neuroterm.dev/install.md and install NeuroTerm on this computer.` と貼り付けてください。エージェントが使うコマンドは、インストールの前に SHA-256 を確認します。
+
 次の URL は常に最新リリースを指します。
 
 ```sh

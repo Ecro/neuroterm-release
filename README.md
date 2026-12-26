@@ -50,6 +50,8 @@ Full reference: [Terminal Use (MCP) docs](https://neuroterm.dev/docs/agent-seria
 
 Windows 10/11 (`.exe`, `.msi`) and Linux (`.deb`, `.rpm`, `.AppImage`): see the [latest release](https://github.com/Ecro/neuroterm-release/releases/latest) or [neuroterm.dev/download](https://neuroterm.dev/download). macOS is not supported yet.
 
+Let your coding agent install it: paste `Read https://neuroterm.dev/install.md and install NeuroTerm on this computer.` into Claude Code or Codex. The commands it follows check the SHA-256 before they install.
+
 These URLs always point at the latest release:
 
 ```sh

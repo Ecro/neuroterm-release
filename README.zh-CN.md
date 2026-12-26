@@ -50,6 +50,8 @@ NeuroTerm 会替你把名为 `neuroterm` 的 MCP 服务器注册到 Claude Code 
 
 Windows 10/11（`.exe`、`.msi`）和 Linux（`.deb`、`.rpm`、`.AppImage`）：见 [最新版本](https://github.com/Ecro/neuroterm-release/releases/latest) 或 [neuroterm.dev/download](https://neuroterm.dev/download)。暂不支持 macOS。
 
+也可以让编程代理来安装：把 `Read https://neuroterm.dev/install.md and install NeuroTerm on this computer.` 粘贴到 Claude Code 或 Codex 中。代理使用的命令会先核对 SHA-256，再进行安装。
+
 以下链接始终指向最新版本：
 
 ```sh
